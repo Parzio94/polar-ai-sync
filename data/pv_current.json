@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "pv_jour": {
-    "pea": 0,
-    "cto": 0,
-    "crypto": 0,
-    "total": 0
+    "pea": 205,
+    "cto": 9,
+    "crypto": 7,
+    "total": 221
   },
   "pv_mois": {
-    "pea": 0,
-    "cto": 0,
-    "crypto": 0,
-    "total": 0
+    "pea": 205,
+    "cto": 9,
+    "crypto": 7,
+    "total": 221
   }
 }
