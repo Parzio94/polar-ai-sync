@@ -139,14 +139,15 @@
 │   │   ├── week_2026-11-09.json
 │   │   ├── week_2026-11-16.json
 │   │   ├── week_2026-11-23.json
+│   │   ├── week_2026-11-30.json
 │   │   ├── week_current.json
-│   │   ├── week_current_backup_20261019_071001.json
 │   │   ├── week_current_backup_20261026_071002.json
 │   │   ├── week_current_backup_20261102_071001.json
 │   │   ├── week_current_backup_20261109_071001.json
 │   │   ├── week_current_backup_20261116_071001.json
 │   │   ├── week_current_backup_20261123_071002.json
-│   │   └── week_current_backup_20261130_071001.json
+│   │   ├── week_current_backup_20261130_071001.json
+│   │   └── week_current_backup_20261207_071002.json
 │   ├── y1BpOk3Q_splits.json
 │   ├── yJmQA3Vr_splits.json
 │   ├── yMLev2Ld_splits.json
@@ -343,4 +344,4 @@
 ├── xlsx_to_programme.py
 └── xlsx_to_programme.py.bak
 
-19 directories, 325 files
+19 directories, 326 files
