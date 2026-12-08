@@ -18,21 +18,21 @@
     }
   },
   "_last": {
-    "val_pea": 17596,
-    "val_cto": 5116,
-    "val_crypto": 1000,
-    "val_total": 23712,
+    "val_pea": 17279,
+    "val_cto": 5127,
+    "val_crypto": 987,
+    "val_total": 23393,
     "pv_jour": {
-      "pea": 0,
-      "cto": 2,
-      "crypto": 59,
-      "total": 61
+      "pea": -317,
+      "cto": 11,
+      "crypto": -13,
+      "total": -319
     },
     "pv_mois": {
-      "pea": 15,
-      "cto": 62,
-      "crypto": -212,
-      "total": -135
+      "pea": -302,
+      "cto": 73,
+      "crypto": -225,
+      "total": -454
     }
   },
   "_ym": "2026-12",
@@ -147,6 +147,24 @@
       "cto": 62,
       "crypto": -212,
       "total": -135
+    }
+  },
+  "2026-12-08": {
+    "val_pea": 17279,
+    "val_cto": 5127,
+    "val_crypto": 987,
+    "val_total": 23393,
+    "pv_jour": {
+      "pea": -317,
+      "cto": 11,
+      "crypto": -13,
+      "total": -319
+    },
+    "pv_mois": {
+      "pea": -302,
+      "cto": 73,
+      "crypto": -225,
+      "total": -454
     }
   }
 }
