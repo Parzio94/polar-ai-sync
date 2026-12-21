@@ -15,66 +15,66 @@
       "date": "2027-02-02",
       "jour": "Mardi",
       "sport": "Course",
-      "type": "Qualité — 2km/1km x3 (Tempo / allure IM)",
-      "duree": "1h06",
-      "zone": "Z3-Z4",
-      "rpe": "7",
-      "structure": "🎯 Spécificité IM : relancer puis revenir à l'allure IM sans récupérer\n\nÉCHAUFFEMENT — 13' EF · 6'05-6'20/km · <140 bpm\n\nCORPS — 3 x, enchaîné sans récup :\n  • 2 km à 85 % · 4'20-4'28/km · FC ≈165\n  • 1 km allure IM · 4'55-5'10/km · FC 150-155\n\nRETOUR AU CALME — 8' EF · 6'05-6'20/km\n\n⚠ Le km allure IM se court sans s'arrêter : on récupère EN courant",
-      "dist_cible": 12.5
+      "type": "EF Z2 — récupération post-10 km",
+      "duree": "1h02",
+      "zone": "Z1-Z2",
+      "rpe": "2",
+      "structure": "🎯 Récupérer du 10 km en gardant le volume\n\nÉCHAUFFEMENT — 5' très souple\nCORPS — 52' Z1-Z2 · 6'10/km ou plus lent · FC 120-135\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Eau, rien à manger\n⚠ Deux jours après le 10 km : si les mollets tirent, coupe à 40'\n📏 Total 10 km · environ 62'",
+      "dist_cible": 10.0
     },
     {
       "date": "2027-02-02",
       "jour": "Mardi",
       "sport": "Velo",
       "type": "Vélo récupération Z1",
-      "duree": "54min",
-      "zone": "Z2",
+      "duree": "1h",
+      "zone": "Z1",
       "rpe": "2",
-      "structure": "🎯 Récupération active\n\nCORPS — 54' Z1-Z2 très facile · 120-130 W (60 % FTP) · FC libre ≈ 120-132 bpm (les watts commandent) · 85-90 rpm\n\n⚠ Zéro effort, jambes qui tournent : si tu hésites, encore plus facile",
-      "dist_cible": 25.0
+      "structure": "🎯 Récupération active : faire circuler, pas s'entraîner\n\nÉCHAUFFEMENT — 5' très souple · < 110 W\nCORPS — 50' Z1 · 100-125 W (45-55 % FTP) · 90-95 rpm · FC < 125\nRETOUR AU CALME — 5' très souple\n\n🍌 Eau ; rien à manger, c'est une récupération\n⚠ Zéro effort : si tu hésites, encore plus facile\n📏 Total 28 km · 60' (1h00)",
+      "dist_cible": 28.0
     },
     {
       "date": "2027-02-03",
       "jour": "Mercredi",
       "sport": "Velo",
       "type": "Vélo clé — Test FTP 20'",
-      "duree": "2h21",
+      "duree": "2h15",
       "zone": "Z4",
       "rpe": "9",
-      "structure": "🎯 Mesurer ta FTP (frais, après la semaine de décharge)\n\nÉCHAUFFEMENT — 25' Z2 · 125-145 W (60-70 % FTP) · <140 bpm · 85-92 rpm\n  dont 3 x 1' rapide à 110 rpm\n  puis 5' très facile · 105-125 W (50-60 % FTP)\n\nTEST — 20' effort maximal régulier · 85-95 rpm\n  • 5 premières minutes à 210 W (100 % FTP)\n  • puis +5 W toutes les 5' si tu te sens bien\n  • note la puissance moyenne des 20' et la FC moyenne des 10 dernières minutes\n\nAPRÈS LE TEST — 81' Z2 · 125-145 W (60-70 % FTP)\nRETOUR AU CALME — 10' Z2 souple · 125-145 W (60-70 % FTP)\n\n🧮 FTP = 0,95 × puissance moyenne des 20' → à reporter dans l'onglet Repères vélo (je recale ensuite les watts du plan)\n\n⚡ RPE 9/10 · 🍌 70 g glucides/h si > 90'\n⚠ Mode libre (pas d'ERG) : pars prudent, c'est la régularité qui fait le bon test",
-      "dist_cible": 66.0
-    },
-    {
-      "date": "2027-02-04",
-      "jour": "Jeudi",
-      "sport": "Course",
-      "type": "EF Z2",
-      "duree": "1h14",
-      "zone": "Z2",
-      "rpe": "4",
-      "structure": "74' EF Z2 (127-140 bpm)\nAllure facile, cadence naturelle",
-      "dist_cible": 12.0
+      "structure": "🎯 Mesurer ta FTP (frais, après la décharge et le 10 km)\n\nÉCHAUFFEMENT — 25' Z2 · 140-160 W · dont 3 x 1' rapide à 110 rpm, puis 5' très facile\nCORPS — 20' effort maximal régulier · 85-95 rpm, mode libre (pas d'ERG)\n  • 5 premières minutes à ta FTP du 02/01 (≈ 100 %)\n  • puis +5 W toutes les 5' si tu te sens bien\n  • note la puissance moyenne des 20' et la FC moyenne des 10 dernières minutes\n  • puis 75' Z2 · 140-160 W\nRETOUR AU CALME — 10' Z1-Z2 souple · < 140 W\n\n📝 FTP = 0,95 × puissance moyenne des 20' : à reporter dans l'onglet Repères vélo (les watts du plan se recalent ensuite)\n🍌 70 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Pars prudent : c'est la régularité qui fait le bon test, pas les 5 premières minutes\n📏 Total 63 km · 135' (2h15)",
+      "dist_cible": 63.0
     },
     {
       "date": "2027-02-04",
       "jour": "Jeudi",
       "sport": "Natation",
       "type": "Natation technique + bloc IM",
-      "duree": "1h44",
+      "duree": "1h42",
       "zone": "-",
-      "rpe": "5",
-      "structure": "🎯 Technique, puis allure IM en continu\n\nÉCHAUFFEMENT — 4 x 50 m facile · repos 30 s\nÉDUCATIFS — 8 x 50 m (catch-up, finger drag, sighting) · repos 30 s\n\nCORPS :\n  • 1600 m continu allure IM · 34'56 (2:11/100 m)\n    passages : 500 m en 10'55 · 1000 m en 21'50 · 1500 m en 32'45\n    sighting toutes les 6-8 cycles de bras\n  • 14 x 100 m pull buoy · 2'08 par 100 (2:08/100 m) · repos 30 s\n    → départ toutes les 2'38\n  • + 50 m à la suite · 1'04\n\nRETOUR AU CALME — 200 m souple\n\n📏 Total 3850 m · environ 104'\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau",
-      "dist_cible_m": 3850
+      "rpe": "4",
+      "structure": "🎯 Technique, puis allure IM\n\nÉCHAUFFEMENT — 400 m souple · 2:25/100 m, puis 8 x 50 m éducatifs (catch-up, finger drag, sighting) · repos 15 s\nCORPS :\n  • 5 x 400 m allure IM · 8'44 par 400 (2:11/100 m) · repos 20 s · sighting toutes les 6-8 cycles de bras\n  • 11 x 100 m pull buoy soutenu · 2'08 (2:08/100 m) · repos 15 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin ; une boisson à 30 g de glucides si la séance dépasse 1h30\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau\n📏 Total 4100 m · environ 102'",
+      "dist_cible_m": 4100
+    },
+    {
+      "date": "2027-02-04",
+      "jour": "Jeudi",
+      "sport": "Course",
+      "type": "EF Z2",
+      "duree": "1h16",
+      "zone": "Z2",
+      "rpe": "4",
+      "structure": "🎯 Endurance fondamentale, volume facile\n\nÉCHAUFFEMENT — 10' très progressif · 6'10/km\nCORPS — 61' EF · 5'40-6'00/km · FC 127-140\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Gel à 45' ; eau\n⚠ Allure conversationnelle : si la FC dépasse 140, ralentis, même en côte\n📏 Total 13 km · environ 76'",
+      "dist_cible": 13.0
     },
     {
       "date": "2027-02-05",
       "jour": "Vendredi",
       "sport": "Course",
       "type": "EF Z2 — court",
-      "duree": "33min",
+      "duree": "31min",
       "zone": "Z1-Z2",
       "rpe": "2",
-      "structure": "33' EF Z1-Z2 (120-135 bpm) — COURT\nVraie récup — pas de strides",
+      "structure": "🎯 Récupération active, volume facile\n\nÉCHAUFFEMENT — 5' très souple\nCORPS — 21' Z1-Z2 · 6'10/km ou plus lent · FC 120-135\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Eau, rien à manger\n⚠ Vraie récupération : pas d'accélérations, jambes qui tournent\n📏 Total 5 km · environ 31'",
       "dist_cible": 5.0
     },
     {
@@ -82,66 +82,66 @@
       "jour": "Vendredi",
       "sport": "Velo",
       "type": "Force spécifique",
-      "duree": "1h56",
+      "duree": "2h15",
       "zone": "Z2-Z3",
       "rpe": "5",
-      "structure": "🎯 Force musculaire spécifique, économie de pédalage\n\nÉCHAUFFEMENT — 74' Z2 · 125-145 W (60-70 % FTP) · 85-92 rpm\n\nCORPS — 5 x :\n  • 4' basse cadence · 160-180 W (75-85 % FTP) · 55-62 rpm\n  • 3' récup Z2 souple · 90 rpm\n\nRETOUR AU CALME — 10' Z2 souple · 125-145 W (60-70 % FTP)\n\n⚡ RPE 6-7/10 · FC 131-155 normale sur les blocs · 🍌 70 g glucides/h si > 90'\n⚠ Assis, buste immobile, genou dans l'axe : c'est la jambe qui pousse, pas le dos",
-      "dist_cible": 54.0
+      "structure": "🎯 Force spécifique : pousser gros à basse cadence, économie de pédalage\n\nÉCHAUFFEMENT — 20' Z2 · 140-160 W · 85-92 rpm\nCORPS — 57' Z2 · 140-160 W, puis 6 x :\n  • 5' basse cadence · 170-195 W (75-85 % FTP) · 55-62 rpm\n  • 3' récup Z2 souple · 90 rpm\nRETOUR AU CALME — 10' Z2 souple · 125-150 W\n\n🍌 70 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Assis, buste immobile, genou dans l'axe : c'est la jambe qui pousse, pas le dos\n📏 Total 63 km · 135' (2h15)",
+      "dist_cible": 63.0
     },
     {
       "date": "2027-02-06",
       "jour": "Samedi",
       "sport": "Natation",
       "type": "Natation endurance",
-      "duree": "1h09",
+      "duree": "1h12",
       "zone": "-",
       "rpe": "4",
-      "structure": "🎯 Endurance aérobie, allure régulière\n\nÉCHAUFFEMENT — 200 m souple · 2:25/100 m\n\nCORPS :\n  • 7 x 300 m soutenu · 6'24 par 300 (2:08/100 m) · repos 20 s\n    → départ toutes les 6'44\n  • + 200 m à la suite · 4'16\n\nRETOUR AU CALME — 200 m souple\n\n📏 Total 2700 m · environ 69'\n⚠ Allure constante sur chaque répétition ; sighting toutes les 6-8 cycles de bras",
-      "dist_cible_m": 2700
+      "structure": "🎯 Endurance aérobie : allure régulière\n\nÉCHAUFFEMENT — 400 m souple · 2:25/100 m\nCORPS :\n  • 5 x 500 m soutenu · 10'40 par 500 (2:08/100 m) · repos 20 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin\n⚠ Même chrono sur chaque répétition ; sighting toutes les 6-8 cycles de bras\n📏 Total 3100 m · environ 72'",
+      "dist_cible_m": 3100
     },
     {
       "date": "2027-02-06",
       "jour": "Samedi",
       "sport": "Course",
-      "type": "SORTIE LONGUE Z2 + fin allure IM — 136' (22 km)",
-      "duree": "2h16",
+      "type": "SORTIE LONGUE Z2 + fin allure IM — 125' (22 km)",
+      "duree": "2h05",
       "zone": "Z2-Z3",
       "rpe": "6",
-      "structure": "126' Z2 (127-140 bpm) | 8' allure IM (150-155 bpm) | 2' RC\nFC < 141 bpm sur 85% du temps\nNutrition : gel à 45' et 90'",
+      "structure": "🎯 Endurance spécifique : finir à l'allure IM sur des jambes fatiguées\n\nÉCHAUFFEMENT — 10' plus lent que l'EF · 6'10/km\nCORPS — 95' Z2 · 5'40-6'00/km · FC 127-140, puis 15' allure IM · 4'45-4'58/km · FC 150-155\nRETOUR AU CALME — 5' trot très lent\n\n🍌 Gel à 45' et 90' ; 500 ml d'eau par heure, comme le jour J\n⚠ Bloc IM jamais sous 4'45/km : on finit la sortie, on ne la gagne pas\n📏 Total 22 km · environ 125' (2h05)",
       "dist_cible": 22.0
-    },
-    {
-      "date": "2027-02-07",
-      "jour": "Dimanche",
-      "sport": "Velo",
-      "type": "Sortie longue — 300' (140.0 km)",
-      "duree": "5h",
-      "zone": "Z2-Z3",
-      "rpe": "6",
-      "structure": "🎯 Endurance fondamentale, tenir la durée\n\nCORPS — 300' (140 km) en Z2 · 125-145 W (60-70 % FTP) · <140 bpm · 85-92 rpm\n  Puissance normalisée visée ≤ 145 W (IF ≤ 0,70)\n\n🍌 70 g glucides/h si > 60'\n⚠ Dans les bosses, plafond 180 W : on monte en Z2-Z3, jamais au seuil",
-      "dist_cible": 140.0
-    },
-    {
-      "date": "2027-02-07",
-      "jour": "Dimanche",
-      "sport": "Course",
-      "type": "CAP en Brick — 20'",
-      "duree": "20min",
-      "zone": "Z2-Z3",
-      "rpe": "4",
-      "structure": "Transition directe après vélo — 20' @ Z2-Z3 (127-155 bpm)\nAdaptation transition vélo→CAP",
-      "dist_cible": 3.5
     },
     {
       "date": "2027-02-07",
       "jour": "Dimanche",
       "sport": "Natation",
       "type": "Natation récupération",
-      "duree": "1h11",
+      "duree": "1h06",
       "zone": "-",
       "rpe": "2",
-      "structure": "🎯 Récupération : relâchement et amplitude\n\nÉCHAUFFEMENT — 200 m souple\n\nCORPS :\n  • 21 x 100 m technique, nage relâchée · FC 110-120 · repos 30 s\n  • + 50 m souple\n\nRETOUR AU CALME — 50 m souple\n\n📏 Total 2400 m · environ 71'\n⚠ Séance de récupération : relâchement, amplitude, aucune recherche de vitesse",
-      "dist_cible_m": 2400
+      "structure": "🎯 Récupération : relâchement et amplitude\n\nÉCHAUFFEMENT — 300 m souple · 2:25/100 m\nCORPS :\n  • 5 x 400 m relâché, pull buoy et plaquettes en alternance · ≈ 2:27/100 m · repos 30 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin\n⚠ Aucune recherche de vitesse : amplitude et glisse\n📏 Total 2500 m · environ 66'",
+      "dist_cible_m": 2500
+    },
+    {
+      "date": "2027-02-07",
+      "jour": "Dimanche",
+      "sport": "Velo",
+      "type": "Sortie longue — 330' (155.0 km)",
+      "duree": "5h30",
+      "zone": "Z2",
+      "rpe": "5",
+      "structure": "🎯 Endurance fondamentale : tenir la durée\n\nÉCHAUFFEMENT — 20' Z1-Z2 progressif · < 150 W\nCORPS :\n  • 300' Z2 · 140-160 W (60-70 % FTP) · FC < 140 · 85-92 rpm\n  • puissance normalisée visée ≤ 160 W (IF ≤ 0,70)\nRETOUR AU CALME — 10' Z1 souple · < 125 W\n\n🍌 70 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Dans les bosses, plafond 195 W : on monte en Z2-Z3, jamais au seuil\n📏 Total 155 km · 330' (5h30)",
+      "dist_cible": 155.0
+    },
+    {
+      "date": "2027-02-07",
+      "jour": "Dimanche",
+      "sport": "Course",
+      "type": "CAP en Brick — 22'",
+      "duree": "22min",
+      "zone": "Z2-Z3",
+      "rpe": "4",
+      "structure": "🎯 Enchaînement vélo → course : trouver la foulée sur des jambes de vélo\n\nÉCHAUFFEMENT — transition directe, chaussures en moins de 3', puis 2' de foulée courte et cadence haute (≥ 175 pas/min)\nCORPS — 18' : 9' allure IM · 4'45-4'58/km · FC 150-155, puis Z2 · 5'40-6'00/km · FC 127-140\nRETOUR AU CALME — 2' de marche\n\n🍌 Dernier gel 20' avant la fin du vélo ; eau pendant la transition\n⚠ Les 2 premiers km paraissent lents et sont souvent trop rapides : regarde la montre\n📏 Total 4 km · environ 22'",
+      "dist_cible": 4.0
     }
   ]
 }

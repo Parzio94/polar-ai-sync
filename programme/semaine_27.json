@@ -5,71 +5,132 @@
       "date": "2027-03-01",
       "jour": "Lundi",
       "sport": "Repos",
-      "type": "Voyage / Installation",
+      "type": "OFF",
       "duree": "-",
       "zone": "-",
       "rpe": "1",
-      "structure": "Voyage aller — repos complet"
+      "structure": "Repos complet"
     },
     {
       "date": "2027-03-02",
       "jour": "Mardi",
-      "sport": "Ski",
-      "type": "Ski alpin",
-      "duree": "6h",
-      "zone": "Aérobie",
-      "rpe": "5",
-      "structure": "Journée ski alpin\nProprioception, gainage, cardio, force\nRécupération mentale — pas de triathlon"
+      "sport": "Course",
+      "type": "Qualité — 2500m progressif x4 (83→90%)",
+      "duree": "1h11",
+      "zone": "Z3-Z4",
+      "rpe": "7",
+      "structure": "🎯 Puissance aérobie : blocs longs progressifs jusqu'au seuil\n\nÉCHAUFFEMENT — 12' EF · 5'35-5'55/km · FC < 140, puis 3 lignes droites\nCORPS — 4 x 2500 m, 3' récup (trot) entre chaque :\n  • 2500 m à 83 % · 4'22-4'29/km (10'55-11'12) · FC ≈161\n  • 2500 m à 85 % · 4'11-4'19/km (10'28-10'48) · FC ≈165\n  • 2500 m à 87 % · 4'02-4'09/km (10'05-10'22) · FC ≈169\n  • 2500 m à 90 % · 3'53-3'58/km (9'42-9'55) · FC ≈175\nRETOUR AU CALME — 8' EF · 5'35-5'55/km\n\n🍌 Eau, rien à manger\n⚠ Le 1er bloc doit paraître facile : la séance se joue sur le dernier\n📏 Total 15 km · environ 71'",
+      "dist_cible": 15.0
+    },
+    {
+      "date": "2027-03-02",
+      "jour": "Mardi",
+      "sport": "Velo",
+      "type": "Vélo récupération Z1",
+      "duree": "1h",
+      "zone": "Z1",
+      "rpe": "2",
+      "structure": "🎯 Récupération active : faire circuler, pas s'entraîner\n\nÉCHAUFFEMENT — 5' très souple · < 115 W\nCORPS — 50' Z1 · 105-125 W (45-55 % FTP) · 90-95 rpm · FC < 125\nRETOUR AU CALME — 5' très souple\n\n🍌 Eau ; rien à manger, c'est une récupération\n⚠ Zéro effort : si tu hésites, encore plus facile\n📏 Total 28 km · 60' (1h00)",
+      "dist_cible": 28.0
     },
     {
       "date": "2027-03-03",
       "jour": "Mercredi",
-      "sport": "Ski",
-      "type": "Ski alpin",
-      "duree": "6h",
-      "zone": "Aérobie",
-      "rpe": "5",
-      "structure": "Journée ski alpin\nProprioception, gainage, cardio, force\nRécupération mentale — pas de triathlon"
+      "sport": "Velo",
+      "type": "Vélo clé — Bloc allure IM 2x40' (136-146 bpm) — r=5'",
+      "duree": "2h45",
+      "zone": "Z2-Z3",
+      "rpe": "6",
+      "structure": "🎯 Spécificité IM : l'effort de course en position aéro, ravitaillement compris\n\nÉCHAUFFEMENT — 20' Z2 progressif · 140-160 W · dont 3 x 1' à 100 rpm\nCORPS — 45' Z2 · 140-160 W, puis 2 x :\n  • 40' allure IM · 160-170 W (70-75 % FTP) · 85-92 rpm · FC 136-146\n  • 5' récup Z1 · < 125 W\nRETOUR AU CALME — 10' Z2 souple · 125-150 W\n\n🍌 80 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Position aéro tenue tout le bloc, ravitaillement pris toutes les 20' comme en course\n📏 Total 77 km · 165' (2h45)",
+      "dist_cible": 77.0
     },
     {
       "date": "2027-03-04",
       "jour": "Jeudi",
-      "sport": "Ski",
-      "type": "Ski alpin",
-      "duree": "6h",
-      "zone": "Aérobie",
-      "rpe": "5",
-      "structure": "Journée ski alpin\nProprioception, gainage, cardio, force\nRécupération mentale — pas de triathlon"
+      "sport": "Natation",
+      "type": "Natation technique + bloc IM",
+      "duree": "1h46",
+      "zone": "-",
+      "rpe": "4",
+      "structure": "🎯 Technique, puis allure IM\n\nÉCHAUFFEMENT — 400 m souple · 2:23/100 m, puis 8 x 50 m éducatifs (catch-up, finger drag, sighting) · repos 15 s\nCORPS :\n  • 5 x 400 m allure IM · 8'36 par 400 (2:09/100 m) · repos 20 s · sighting toutes les 6-8 cycles de bras\n  • 7 x 200 m pull buoy soutenu · 4'12 (2:06/100 m) · repos 15 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin ; une boisson à 30 g de glucides si la séance dépasse 1h30\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau\n📏 Total 4400 m · environ 106'",
+      "dist_cible_m": 4400
+    },
+    {
+      "date": "2027-03-04",
+      "jour": "Jeudi",
+      "sport": "Course",
+      "type": "EF Z2",
+      "duree": "1h20",
+      "zone": "Z2",
+      "rpe": "4",
+      "structure": "🎯 Endurance fondamentale, volume facile\n\nÉCHAUFFEMENT — 10' très progressif · 6'05/km\nCORPS — 65' EF · 5'35-5'55/km · FC 127-140\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Gel à 45' ; eau\n⚠ Allure conversationnelle : si la FC dépasse 140, ralentis, même en côte\n📏 Total 14 km · environ 80'",
+      "dist_cible": 14.0
     },
     {
       "date": "2027-03-05",
       "jour": "Vendredi",
-      "sport": "Ski",
-      "type": "Ski alpin",
-      "duree": "6h",
-      "zone": "Aérobie",
+      "sport": "Course",
+      "type": "EF Z2 — court",
+      "duree": "43min",
+      "zone": "Z1-Z2",
+      "rpe": "2",
+      "structure": "🎯 Récupération active, volume facile\n\nÉCHAUFFEMENT — 5' très souple\nCORPS — 33' Z1-Z2 · 6'05/km ou plus lent · FC 120-135\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Eau, rien à manger\n⚠ Vraie récupération : pas d'accélérations, jambes qui tournent\n📏 Total 7 km · environ 43'",
+      "dist_cible": 7.0
+    },
+    {
+      "date": "2027-03-05",
+      "jour": "Vendredi",
+      "sport": "Velo",
+      "type": "Force spécifique",
+      "duree": "2h30",
+      "zone": "Z2-Z3",
       "rpe": "5",
-      "structure": "Journée ski alpin\nProprioception, gainage, cardio, force\nRécupération mentale — pas de triathlon"
+      "structure": "🎯 Force spécifique : pousser gros à basse cadence, économie de pédalage\n\nÉCHAUFFEMENT — 20' Z2 · 140-160 W · 85-92 rpm\nCORPS — 64' Z2 · 140-160 W, puis 7 x :\n  • 5' basse cadence · 170-195 W (75-85 % FTP) · 55-62 rpm\n  • 3' récup Z2 souple · 90 rpm\nRETOUR AU CALME — 10' Z2 souple · 125-150 W\n\n🍌 80 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Assis, buste immobile, genou dans l'axe : c'est la jambe qui pousse, pas le dos\n📏 Total 70 km · 150' (2h30)",
+      "dist_cible": 70.0
     },
     {
       "date": "2027-03-06",
       "jour": "Samedi",
-      "sport": "Ski",
-      "type": "Ski alpin",
-      "duree": "6h",
-      "zone": "Aérobie",
-      "rpe": "5",
-      "structure": "Journée ski alpin\nProprioception, gainage, cardio, force\nRécupération mentale — pas de triathlon"
+      "sport": "Natation",
+      "type": "Natation endurance",
+      "duree": "1h17",
+      "zone": "-",
+      "rpe": "4",
+      "structure": "🎯 Endurance aérobie : allure régulière\n\nÉCHAUFFEMENT — 400 m souple · 2:23/100 m\nCORPS :\n  • 7 x 400 m soutenu · 8'24 par 400 (2:06/100 m) · repos 20 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin\n⚠ Même chrono sur chaque répétition ; sighting toutes les 6-8 cycles de bras\n📏 Total 3400 m · environ 77'",
+      "dist_cible_m": 3400
+    },
+    {
+      "date": "2027-03-06",
+      "jour": "Samedi",
+      "sport": "Course",
+      "type": "SORTIE LONGUE Z2 — 144' (25 km)",
+      "duree": "2h24",
+      "zone": "Z2",
+      "rpe": "6",
+      "structure": "🎯 Endurance fondamentale : durée et économie de course\n\nÉCHAUFFEMENT — 10' plus lent que l'EF · 6'05/km\nCORPS — 129' Z2 · 5'35-5'55/km · FC 127-140\nRETOUR AU CALME — 5' trot très lent\n\n🍌 Gel à 45' et 90' ; 500 ml d'eau par heure, comme le jour J\n⚠ Allure conversationnelle, cadence 170-175 pas/min : si la FC dépasse 140, ralentis\n📏 Total 25 km · environ 144' (2h24)",
+      "dist_cible": 25.0
     },
     {
       "date": "2027-03-07",
       "jour": "Dimanche",
-      "sport": "Repos",
-      "type": "Retour / Repos",
-      "duree": "-",
+      "sport": "Natation",
+      "type": "Natation récupération",
+      "duree": "1h16",
       "zone": "-",
-      "rpe": "1",
-      "structure": "Voyage retour — repos\nJambes chargées — reprise douce"
+      "rpe": "2",
+      "structure": "🎯 Récupération : relâchement et amplitude\n\nÉCHAUFFEMENT — 300 m souple · 2:23/100 m\nCORPS :\n  • 7 x 300 m relâché, pull buoy et plaquettes en alternance · ≈ 2:25/100 m · repos 30 s\n  • 4 x 50 m dos ou brasse · repos 20 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin\n⚠ Aucune recherche de vitesse : amplitude et glisse\n📏 Total 2800 m · environ 76'",
+      "dist_cible_m": 2800
+    },
+    {
+      "date": "2027-03-07",
+      "jour": "Dimanche",
+      "sport": "Velo",
+      "type": "Sortie longue — 195' (90.0 km)",
+      "duree": "3h15",
+      "zone": "Z2",
+      "rpe": "5",
+      "structure": "🎯 Endurance fondamentale : tenir la durée\n\nÉCHAUFFEMENT — 20' Z1-Z2 progressif · < 150 W\nCORPS :\n  • 165' Z2 · 140-160 W (60-70 % FTP) · FC < 140 · 85-92 rpm\n  • puissance normalisée visée ≤ 160 W (IF ≤ 0,70)\nRETOUR AU CALME — 10' Z1 souple · < 125 W\n\n📝 Départ au ski le soir : pas de course enchaînée\n🍌 80 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Dans les bosses, plafond 195 W : on monte en Z2-Z3, jamais au seuil\n📏 Total 90 km · 195' (3h15)",
+      "dist_cible": 90.0
     }
   ]
 }

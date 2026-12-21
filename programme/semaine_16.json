@@ -49,21 +49,21 @@
       "jour": "Jeudi",
       "sport": "Natation",
       "type": "Natation technique + bloc IM",
-      "duree": "1h40",
+      "duree": "1h31",
       "zone": "-",
-      "rpe": "5",
-      "structure": "🎯 Technique, puis allure IM en continu\n\nÉCHAUFFEMENT — 4 x 50 m facile · repos 30 s\nÉDUCATIFS — 8 x 50 m (catch-up, finger drag, sighting) · repos 30 s\n\nCORPS :\n  • 1200 m continu allure IM · 26'36 (2:13/100 m)\n    passages : 500 m en 11'05 · 1000 m en 22'10\n    sighting toutes les 6-8 cycles de bras\n  • 15 x 100 m pull buoy · 2'10 par 100 (2:10/100 m) · repos 30 s\n    → départ toutes les 2'40\n  • + 50 m à la suite · 1'05\n\nRETOUR AU CALME — 200 m souple\n\n📏 Total 3550 m · environ 100'\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau",
-      "dist_cible_m": 3550
+      "rpe": "4",
+      "structure": "🎯 Technique, puis allure IM\n\nÉCHAUFFEMENT — 400 m souple · 2:27/100 m, puis 8 x 50 m éducatifs (catch-up, finger drag, sighting) · repos 15 s\nCORPS :\n  • 4 x 400 m allure IM · 8'52 par 400 (2:13/100 m) · repos 20 s · sighting toutes les 6-8 cycles de bras\n  • 5 x 200 m pull buoy soutenu · 4'20 (2:10/100 m) · repos 15 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin ; une boisson à 30 g de glucides si la séance dépasse 1h30\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau\n📏 Total 3600 m · environ 91'",
+      "dist_cible_m": 3600
     },
     {
       "date": "2026-12-17",
       "jour": "Jeudi",
       "sport": "Course",
       "type": "EF Z2 + accélérations",
-      "duree": "1h02",
+      "duree": "58min",
       "zone": "Z1-Z2",
       "rpe": "2",
-      "structure": "62' EF Z2 (127-140 bpm)\n6x20'' accélérations en fin — allure libre\nTrès facile, aucune pression chrono",
+      "structure": "🎯 Endurance fondamentale et relâchement de la foulée\n\nÉCHAUFFEMENT — 10' très progressif · 6'10/km\nCORPS — 43' EF · 5'40-6'00/km · FC 127-140, puis 6 x 20'' accélérations (récup 40'' trot)\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Eau, rien à manger\n⚠ Accélérations relâchées, jamais des sprints\n📏 Total 10 km · environ 58'",
       "dist_cible": 10.0
     },
     {
@@ -71,55 +71,55 @@
       "jour": "Vendredi",
       "sport": "Velo",
       "type": "Force spécifique",
-      "duree": "1h58",
+      "duree": "2h",
       "zone": "Z2-Z3",
       "rpe": "5",
-      "structure": "🎯 Force musculaire spécifique, économie de pédalage\n\nÉCHAUFFEMENT — 83' Z2 · 125-145 W (60-70 % FTP) · 85-92 rpm\n\nCORPS — 4 x :\n  • 4' basse cadence · 160-180 W (75-85 % FTP) · 55-62 rpm\n  • 3' récup Z2 souple · 90 rpm\n\nRETOUR AU CALME — 10' Z2 souple · 125-145 W (60-70 % FTP)\n\n⚡ RPE 6-7/10 · FC 131-155 normale sur les blocs · 🍌 60 g glucides/h si > 90'\n⚠ Assis, buste immobile, genou dans l'axe : c'est la jambe qui pousse, pas le dos",
-      "dist_cible": 55.0
+      "structure": "🎯 Force spécifique : pousser gros à basse cadence, économie de pédalage\n\nÉCHAUFFEMENT — 20' Z2 · 135-160 W · 85-92 rpm\nCORPS — 42' Z2 · 135-160 W, puis 6 x :\n  • 5' basse cadence · 170-190 W (75-85 % FTP) · 55-62 rpm\n  • 3' récup Z2 souple · 90 rpm\nRETOUR AU CALME — 10' Z2 souple · 125-145 W\n\n🍌 60 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Assis, buste immobile, genou dans l'axe : c'est la jambe qui pousse, pas le dos\n📏 Total 56 km · 120' (2h00)",
+      "dist_cible": 56.0
     },
     {
       "date": "2026-12-19",
       "jour": "Samedi",
       "sport": "Natation",
       "type": "Natation endurance",
-      "duree": "1h04",
+      "duree": "58min",
       "zone": "-",
       "rpe": "4",
-      "structure": "🎯 Endurance aérobie, allure régulière\n\nÉCHAUFFEMENT — 200 m souple · 2:27/100 m\n\nCORPS :\n  • 6 x 300 m soutenu · 6'30 par 300 (2:10/100 m) · repos 20 s\n    → départ toutes les 6'50\n  • + 250 m à la suite · 5'25\n\nRETOUR AU CALME — 200 m souple\n\n📏 Total 2450 m · environ 64'\n⚠ Allure constante sur chaque répétition ; sighting toutes les 6-8 cycles de bras",
-      "dist_cible_m": 2450
+      "structure": "🎯 Endurance aérobie : allure régulière\n\nÉCHAUFFEMENT — 400 m souple · 2:27/100 m\nCORPS :\n  • 6 x 300 m soutenu · 6'30 par 300 (2:10/100 m) · repos 20 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin\n⚠ Même chrono sur chaque répétition ; sighting toutes les 6-8 cycles de bras\n📏 Total 2400 m · environ 58'",
+      "dist_cible_m": 2400
     },
     {
       "date": "2026-12-19",
       "jour": "Samedi",
       "sport": "Course",
-      "type": "SORTIE LONGUE Z2 — 111' (18 km)",
-      "duree": "1h51",
+      "type": "SORTIE LONGUE Z2 — 105' (18 km)",
+      "duree": "1h45",
       "zone": "Z2",
       "rpe": "6",
-      "structure": "Z2 111' stable (127-140 bpm)\nAllure conversationnelle — cadence 170-175 spm\nGel à 45' et 90'",
+      "structure": "🎯 Endurance fondamentale : durée et économie de course\n\nÉCHAUFFEMENT — 10' plus lent que l'EF · 6'10/km\nCORPS — 90' Z2 · 5'40-6'00/km · FC 127-140\nRETOUR AU CALME — 5' trot très lent\n\n🍌 Gel à 45' ; eau\n⚠ Allure conversationnelle, cadence 170-175 pas/min : si la FC dépasse 140, ralentis\n📏 Total 18 km · environ 105' (1h45)",
       "dist_cible": 18.0
     },
     {
       "date": "2026-12-20",
       "jour": "Dimanche",
-      "sport": "Velo",
-      "type": "Sortie longue — 289' (135.0 km)",
-      "duree": "4h49",
-      "zone": "Z2-Z3",
-      "rpe": "6",
-      "structure": "🎯 Endurance fondamentale, tenir la durée\n\nCORPS — 289' (135 km) en Z2 · 125-145 W (60-70 % FTP) · <140 bpm · 85-92 rpm\n  Puissance normalisée visée ≤ 145 W (IF ≤ 0,70)\n\n🍌 60 g glucides/h si > 60'\n⚠ Dans les bosses, plafond 180 W : on monte en Z2-Z3, jamais au seuil",
-      "dist_cible": 135.0
+      "sport": "Natation",
+      "type": "Natation récupération",
+      "duree": "1h01",
+      "zone": "-",
+      "rpe": "2",
+      "structure": "🎯 Récupération : relâchement et amplitude\n\nÉCHAUFFEMENT — 300 m souple · 2:27/100 m\nCORPS :\n  • 3 x 500 m relâché, pull buoy et plaquettes en alternance · ≈ 2:29/100 m · repos 30 s\n  • 4 x 50 m dos ou brasse · repos 20 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau au bord du bassin\n⚠ Aucune recherche de vitesse : amplitude et glisse\n📏 Total 2200 m · environ 61'",
+      "dist_cible_m": 2200
     },
     {
       "date": "2026-12-20",
       "jour": "Dimanche",
-      "sport": "Natation",
-      "type": "Natation endurance",
-      "duree": "1h",
-      "zone": "-",
-      "rpe": "4",
-      "structure": "🎯 Endurance aérobie, allure régulière\n\nÉCHAUFFEMENT — 200 m souple · 2:27/100 m\n\nCORPS :\n  • 9 x 200 m soutenu · 4'20 par 200 (2:10/100 m) · repos 20 s\n    → départ toutes les 4'40\n\nRETOUR AU CALME — 200 m souple\n\n📏 Total 2200 m · environ 60'\n⚠ Allure constante sur chaque répétition ; sighting toutes les 6-8 cycles de bras",
-      "dist_cible_m": 2200
+      "sport": "Velo",
+      "type": "Sortie longue — 290' (135.0 km)",
+      "duree": "4h50",
+      "zone": "Z2",
+      "rpe": "5",
+      "structure": "🎯 Endurance fondamentale : tenir la durée\n\nÉCHAUFFEMENT — 20' Z1-Z2 progressif · < 145 W\nCORPS :\n  • 260' Z2 · 135-160 W (60-70 % FTP) · FC < 140 · 85-92 rpm\n  • puissance normalisée visée ≤ 160 W (IF ≤ 0,70)\nRETOUR AU CALME — 10' Z1 souple · < 125 W\n\n🍌 60 g de glucides/h dès la 1re heure et 500-750 ml d'eau/h : entraînement digestif du jour J\n⚠ Dans les bosses, plafond 190 W : on monte en Z2-Z3, jamais au seuil\n📏 Total 135 km · 290' (4h50)",
+      "dist_cible": 135.0
     }
   ]
 }

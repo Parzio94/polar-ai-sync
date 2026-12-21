@@ -14,24 +14,35 @@
     {
       "date": "2027-06-22",
       "jour": "Mardi",
+      "sport": "Course",
+      "type": "EF + strides",
+      "duree": "17min",
+      "zone": "Z1-Z2",
+      "rpe": "2",
+      "structure": "🎯 Endurance fondamentale et relâchement de la foulée\n\nÉCHAUFFEMENT — 10' très progressif · 6'00/km\nCORPS — 2' EF · 5'30-5'50/km · FC 127-140, puis 4 x 20'' strides (récup 40'' trot)\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Eau, rien à manger\n⚠ Accélérations relâchées, jamais des sprints\n📏 Total 3 km · environ 17'",
+      "dist_cible": 3.0
+    },
+    {
+      "date": "2027-06-22",
+      "jour": "Mardi",
       "sport": "Velo",
       "type": "Activation — 3x5' allure IM + vérif vélo",
       "duree": "1h",
       "zone": "Z1-Z2",
       "rpe": "2",
-      "structure": "🎯 Activation + vérification matériel (réglages, pression des pneus, ravitaillement de course)\n\nÉCHAUFFEMENT — 36' Z2 · 125-145 W (60-70 % FTP) · 85-92 rpm\n\nCORPS — 3 x :\n  • 5' allure IM · 145-160 W (70-75 % FTP) · FC 136-146\n  • 3' souple · <115 W (<55 % FTP)\n\nRETOUR AU CALME — 3' souple\n\n⚠ Sensations seulement : aucun watt au-dessus de 160 W, on garde tout pour dimanche",
+      "structure": "🎯 Activation : retrouver les sensations de course et vérifier le matériel (pression, ravitaillement)\n\nÉCHAUFFEMENT — 29' Z2 · 140-165 W · 85-92 rpm\nCORPS — 3 x :\n  • 5' allure IM · 165-175 W · FC 136-146\n  • 2' souple · < 130 W\nRETOUR AU CALME — 5' souple\n\n🍌 Eau\n⚠ Sensations seulement : aucun watt au-dessus de 175 W, on garde tout pour dimanche\n📏 Total 28 km · 60'",
       "dist_cible": 28.0
     },
     {
-      "date": "2027-06-22",
-      "jour": "Mardi",
-      "sport": "Course",
-      "type": "EF + strides",
-      "duree": "20min",
-      "zone": "Z1-Z2",
+      "date": "2027-06-23",
+      "jour": "Mercredi",
+      "sport": "Natation",
+      "type": "Natation — 3x300 allure IM (activation)",
+      "duree": "40min",
+      "zone": "-",
       "rpe": "2",
-      "structure": "20' EF Z2 (127-140 bpm) | 4x20'' strides en fin\nJambes légères, aucune fatigue",
-      "dist_cible": 3.0
+      "structure": "🎯 Activation : allure IM\n\nÉCHAUFFEMENT — 300 m souple · 2:21/100 m\nCORPS :\n  • 3 x 300 m allure IM · 6'21 par 300 (2:07/100 m) · repos 30 s · sighting\n  • 4 x 50 m progressif jusqu'à l'allure course · repos 20 s\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau\n📏 Total 1600 m · environ 40'",
+      "dist_cible_m": 1600
     },
     {
       "date": "2027-06-23",
@@ -41,30 +52,8 @@
       "duree": "35min",
       "zone": "Z1-Z2",
       "rpe": "2",
-      "structure": "🎯 Activation/vérification matériel\n\nCORPS — 35' Z2 très facile · 105-125 W (50-60 % FTP) · <140 bpm · 85-90 rpm\n\n⚠ Aucun effort : on vérifie le vélo, pas la forme",
+      "structure": "🎯 Activation et vérification du matériel\n\nÉCHAUFFEMENT — 5' très souple · < 130 W\nCORPS — 25' Z1-Z2 très facile · 120-140 W · 85-90 rpm\nRETOUR AU CALME — 5' très souple\n\n🍌 Eau\n⚠ Aucun effort : on vérifie le vélo, pas la forme\n📏 Total 16 km · 35'",
       "dist_cible": 16.0
-    },
-    {
-      "date": "2027-06-23",
-      "jour": "Mercredi",
-      "sport": "Natation",
-      "type": "Natation — 3x300 allure IM (activation)",
-      "duree": "45min",
-      "zone": "Z1-Z2",
-      "rpe": "3",
-      "structure": "🎯 Activation : allure IM\n\nÉCHAUFFEMENT — 300 m souple · 2:21/100 m\n\nCORPS :\n  • 3 x 300 m allure IM · 6'21 par 300 (2:07/100 m) · repos 30 s\n    → départ toutes les 6'51\n    sighting toutes les 6-8 cycles de bras\n\nDÉTENTE — 4 x 50 m progressif (du souple à l'allure course) · repos 20 s\nRETOUR AU CALME — 200 m souple · en mer si possible\n\n📏 Total 1600 m · environ 45'\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau",
-      "dist_cible_m": 1600
-    },
-    {
-      "date": "2027-06-24",
-      "jour": "Jeudi",
-      "sport": "Velo",
-      "type": "Activation — 3x2' allure IM",
-      "duree": "45min",
-      "zone": "Z1-Z2",
-      "rpe": "2",
-      "structure": "🎯 Activation, retrouver les sensations de course\n\nÉCHAUFFEMENT — 30' Z2 · 125-145 W (60-70 % FTP) · 85-92 rpm\n\nCORPS — 3 x :\n  • 2' allure IM · 145-160 W (70-75 % FTP) · FC 136-146\n  • 2' souple · <115 W (<55 % FTP)\n\nRETOUR AU CALME — 5' souple\n\n⚠ Sensations seulement : aucun watt au-dessus de 160 W, on garde tout pour dimanche",
-      "dist_cible": 21.0
     },
     {
       "date": "2027-06-24",
@@ -74,8 +63,19 @@
       "duree": "25min",
       "zone": "Z1-Z2",
       "rpe": "2",
-      "structure": "25' EF Z2 (127-140 bpm) dont 3x1' allure IM (150-155 bpm) — r=2'\nVisualisation de la course (transitions, ravitaillement)",
+      "structure": "🎯 Activation et visualisation de la course\n\nÉCHAUFFEMENT — 10' EF · 5'30-5'50/km\nCORPS :\n  • 3 x 1' allure IM · 4'39-4'52/km · FC 150-155, récup 2' trot\nRETOUR AU CALME — 6' EF très facile\n\n🍌 Eau\n⚠ Visualise la course : transitions, ravitaillements, premiers km du marathon\n📏 Total 4 km · environ 25'",
       "dist_cible": 4.0
+    },
+    {
+      "date": "2027-06-24",
+      "jour": "Jeudi",
+      "sport": "Velo",
+      "type": "Activation — 3x2' allure IM",
+      "duree": "45min",
+      "zone": "Z1-Z2",
+      "rpe": "2",
+      "structure": "🎯 Activation : retrouver les sensations de course\n\nÉCHAUFFEMENT — 23' Z2 · 140-165 W · 85-92 rpm\nCORPS — 3 x :\n  • 2' allure IM · 165-175 W · FC 136-146\n  • 2' souple · < 130 W\nRETOUR AU CALME — 5' souple\n\n🍌 Eau\n⚠ Sensations seulement : aucun watt au-dessus de 175 W, on garde tout pour dimanche\n📏 Total 21 km · 45'",
+      "dist_cible": 21.0
     },
     {
       "date": "2027-06-25",
@@ -83,9 +83,9 @@
       "sport": "Natation",
       "type": "Activation natation — 1200 m",
       "duree": "30min",
-      "zone": "Z1-Z2",
+      "zone": "-",
       "rpe": "2",
-      "structure": "🎯 Activation de la veille\n\nÉCHAUFFEMENT — 300 m souple · 2:21/100 m\n\nCORPS :\n  • 5 x 100 m allure course · 2'07 par 100 (2:07/100 m) · repos 20 s\n    → départ toutes les 2'27\n\nDÉTENTE — 4 x 50 m souple\nRETOUR AU CALME — 200 m souple · repérage du parcours\n\n📏 Total 1200 m · environ 30'\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau",
+      "structure": "🎯 Activation de la veille de la veille\n\nÉCHAUFFEMENT — 300 m souple · 2:21/100 m\nCORPS :\n  • 5 x 100 m allure course · 2'07 (2:07/100 m) · repos 20 s\n  • 4 x 50 m souple\nRETOUR AU CALME — 200 m souple\n\n🍌 Eau\n⚠ Pilotage à l'horloge du bassin : la FC au poignet est peu fiable dans l'eau\n📏 Total 1200 m · environ 30'",
       "dist_cible_m": 1200
     },
     {
@@ -93,11 +93,33 @@
       "jour": "Vendredi",
       "sport": "Course",
       "type": "EF très facile",
-      "duree": "15min",
+      "duree": "12min",
       "zone": "Z1-Z2",
       "rpe": "2",
-      "structure": "EF très facile (127-140 bpm)",
-      "dist_cible": 2.5
+      "structure": "🎯 Décrasser après la course\n\nÉCHAUFFEMENT — 5' très souple\nCORPS — 2' Z1-Z2 · 6'00/km ou plus lent · FC 120-135\nRETOUR AU CALME — 5' trot très lent + 5' de mobilité\n\n🍌 Eau, rien à manger\n⚠ Aucune allure à tenir : si les jambes sont lourdes, marche 1' toutes les 10'\n📏 Total 2 km · environ 12'",
+      "dist_cible": 2.0
+    },
+    {
+      "date": "2027-06-26",
+      "jour": "Samedi",
+      "sport": "Natation",
+      "type": "Nage 10' en eau libre",
+      "duree": "10min",
+      "zone": "-",
+      "rpe": "2",
+      "structure": "🎯 Repérage en eau libre\n\nÉCHAUFFEMENT — 2' souple en combinaison\nCORPS :\n  • 400 m souple sur le parcours si autorisé, repérage des bouées\nRETOUR AU CALME — sortie de l'eau\n\n🍌 Eau\n⚠ Sighting toutes les 6-8 cycles de bras\n📏 Total 400 m · environ 10'",
+      "dist_cible_m": 400
+    },
+    {
+      "date": "2027-06-26",
+      "jour": "Samedi",
+      "sport": "Course",
+      "type": "Footing 12' + 3 accélérations",
+      "duree": "12min",
+      "zone": "Z1-Z2",
+      "rpe": "2",
+      "structure": "🎯 Garder les jambes vives la veille\n\nÉCHAUFFEMENT — 2' marche\nCORPS — 8' EF · 5'30-5'50/km, puis 3 accélérations de 15'' à l'allure course\nRETOUR AU CALME — 2' trot\n\n🍌 Eau\n⚠ Après le vélo d'activation\n📏 Total 2 km · environ 12'",
+      "dist_cible": 2.0
     },
     {
       "date": "2027-06-26",
@@ -107,30 +129,8 @@
       "duree": "25min",
       "zone": "Z1-Z2",
       "rpe": "2",
-      "structure": "🎯 Activation/vérification matériel\n\nCORPS — 25' Z2 très facile · 105-125 W (50-60 % FTP) · <140 bpm · 85-90 rpm\n\n⚠ Aucun effort : on vérifie le vélo, pas la forme",
+      "structure": "🎯 Activation et dépôt du vélo en T1\n\nÉCHAUFFEMENT — 5' très souple · < 130 W\nCORPS — 15' Z1-Z2 très facile · 120-140 W · 85-90 rpm\nRETOUR AU CALME — 5' très souple\n\n🍌 Eau\n⚠ Aucun effort : on vérifie le vélo, pas la forme\n📏 Total 12 km · 25'",
       "dist_cible": 12.0
-    },
-    {
-      "date": "2027-06-26",
-      "jour": "Samedi",
-      "sport": "Course",
-      "type": "Footing 10' + 3 accélérations",
-      "duree": "10min",
-      "zone": "Z1-Z2",
-      "rpe": "2",
-      "structure": "10' EF Z2 (127-140 bpm) | 3 accélérations de 15'' à allure course\nAprès le vélo d'activation",
-      "dist_cible": 1.5
-    },
-    {
-      "date": "2027-06-26",
-      "jour": "Samedi",
-      "sport": "Natation",
-      "type": "Nage 10' en eau libre",
-      "duree": "10min",
-      "zone": "Z1-Z2",
-      "rpe": "2",
-      "structure": "🎯 Repérage en eau libre\n\nCORPS :\n  • 400 m souple en combinaison, sur le parcours si autorisé\n\n📏 Total 400 m · environ 10'\n⚠ Repérage des bouées et du sighting toutes les 6-8 cycles de bras",
-      "dist_cible_m": 400
     },
     {
       "date": "2027-06-27",
