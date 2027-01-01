@@ -1,0 +1,19 @@
+{
+  "ym": "2026-12",
+  "generated_at": "2027-01-01T08:00:01.076277",
+  "interets": {
+    "livrets": 73.94,
+    "autres_produits": 74.14,
+    "scpi": 7.48,
+    "total": 155.57
+  },
+  "patrimoine": {
+    "livrets": 60324.0,
+    "pea": 21673.02,
+    "cto": 3750.52,
+    "crypto": 2252.35,
+    "scpi": 1350.0,
+    "autres_produits": 18201.78,
+    "total": 107551.67
+  }
+}
