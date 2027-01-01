@@ -1,0 +1,44 @@
+{
+  "2027-01-01": {
+    "val_pea": 17740,
+    "val_cto": 5243,
+    "val_crypto": 1070,
+    "val_total": 24053,
+    "pv_jour": {
+      "pea": 0,
+      "cto": 0,
+      "crypto": 0,
+      "total": 0
+    },
+    "pv_mois": {
+      "pea": 0,
+      "cto": 0,
+      "crypto": 0,
+      "total": 0
+    }
+  },
+  "_last": {
+    "val_pea": 17740,
+    "val_cto": 5243,
+    "val_crypto": 1070,
+    "val_total": 24053,
+    "pv_jour": {
+      "pea": 0,
+      "cto": 0,
+      "crypto": 0,
+      "total": 0
+    },
+    "pv_mois": {
+      "pea": 0,
+      "cto": 0,
+      "crypto": 0,
+      "total": 0
+    }
+  },
+  "_ym": "2027-01",
+  "_first_day": {
+    "val_pea": 17740,
+    "val_cto": 5243,
+    "val_crypto": 1070
+  }
+}
